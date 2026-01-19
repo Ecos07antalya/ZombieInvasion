@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PipelineBuildEvent xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <SourceFile>c:/Users/PVPsk/OneDrive/Masaüstü/ZombiOyunum/Content/mega_sfx.wav</SourceFile>
+  <SourceTime>2026-01-19T22:42:10.0713828+03:00</SourceTime>
+  <DestFile>c:/Users/PVPsk/OneDrive/Masaüstü/ZombiOyunum/Content/bin/DesktopGL/Content/mega_sfx.xnb</DestFile>
+  <DestTime>2026-01-19T22:44:47.2893952+03:00</DestTime>
+  <Importer>WavImporter</Importer>
+  <ImporterTime>2025-10-20T17:25:32+03:00</ImporterTime>
+  <Processor>SoundEffectProcessor</Processor>
+  <ProcessorTime>2025-10-20T17:25:32+03:00</ProcessorTime>
+  <Parameters>
+    <Key>Quality</Key>
+    <Value>Best</Value>
+  </Parameters>
+  <Dependencies />
+  <BuildAsset />
+  <BuildOutput />
+</PipelineBuildEvent>
